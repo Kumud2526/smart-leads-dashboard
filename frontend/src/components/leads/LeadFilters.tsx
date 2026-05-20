@@ -18,6 +18,7 @@ const LeadFilters: React.FC<LeadFiltersProps> = ({
       onFilterChange({ search: searchInput });
     }, 500);
     return () => clearTimeout(timer);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [searchInput]);
 
   return (
